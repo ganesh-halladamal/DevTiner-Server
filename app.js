@@ -24,7 +24,7 @@ const corsOptions = {
 app.use(cors(corsOptions));
 
 // Mount the src/app.js routes under /api
-app.use('/api', srcApp);
+app.use('/', srcApp);
 
 // Serve static files from uploads directory
 const uploadsPath = path.join(__dirname, 'uploads');
